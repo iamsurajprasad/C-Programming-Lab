@@ -1,4 +1,4 @@
-// Writr a C program to access 2D matrix.
+// Write a C program to access 2D matrix.
 
 #include <stdio.h>
 int main()
